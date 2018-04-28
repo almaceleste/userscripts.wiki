@@ -6,7 +6,7 @@
  > 4. Refresh opened pages  
  > 5. Enjoy  
  
-###### You could also install this scripts by simply clicking script name in the [list of scripts](../README.md#list-of-scripts) below or from my [external repos](../README.md#external-repos) as well.  
+###### You could also install this scripts by simply clicking script name in the [list of scripts](../blob/master/README.md#list-of-scripts) below or from my [external repos](../blob/master/README.md#external-repos) as well.  
 
 ## Platform
 [![Chrome](https://img.shields.io/badge/Chrome-Linux,_Windows,_Mac,_Chrome_OS-lightgrey.svg?longCache=true)](https://tampermonkey.net/?browser=chrome)  
