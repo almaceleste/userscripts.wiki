@@ -3,11 +3,11 @@ If you want to minimize interface of Tampermonkey and maximize useful space of t
 <table><tr><td align='center'>
 
 ###### Tampermonkey settings before and after 
-<a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced_before.png'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced_before.png' alt='before' width='50%'/></a><a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced_after.png' title='after'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced_after.png' width='50%'/></a>
+<a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced_before.png' title='before'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced_before.png' alt='before' width='50%'/></a><a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced_after.png' title='after'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced_after.png' alt='after' width='50%'/></a>
 </td><td align='center'>
 
 ###### Tampermonkey editor before and after 
-<a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_before.png'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_before.png' width='50%'/></a><a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_after.png'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_after.png' width='50%'/></a>
+<a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_before.png' title='before'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_before.png' alt='before' width='50%'/></a><a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_after.png' title='after'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_after.png' alt='after' width='50%'/></a>
 </td></tr></table>
 
 ##### You could do it in several following steps:  
