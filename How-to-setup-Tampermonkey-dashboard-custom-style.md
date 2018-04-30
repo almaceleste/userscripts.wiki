@@ -7,7 +7,7 @@ If you want to minimize interface of Tampermonkey and maximize useful space of t
 </td><td align='center'>
 
 ###### Tampermonkey editor before and after 
-<img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_before.png' width='50%'/><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_after.png' width='50%'/>
+<a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_before.png'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_before.png' width='50%'/></a><a href='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_after.png'><img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_editor_after.png' width='50%'/></a>
 </td></tr></table>
 
 ##### You could do it in several following steps:  
