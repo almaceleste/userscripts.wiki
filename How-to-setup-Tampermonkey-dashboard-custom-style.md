@@ -18,7 +18,7 @@ If you want to minimize interface of Tampermonkey and maximize useful space of t
    to `Advanced`  
     <img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_advanced.png'/>  
   4. Paste `css` rules from the [tampermonkey.css](https://github.com/almaceleste/userscripts/raw/master/css/tampermonkey.css) file (or your own rules) to the `User CSS` textbox  
-    <img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_code.png'/>
+    <img src='https://github.com/almaceleste/userscripts/raw/master/img/tm_settings_code.png'/>  
     4.1. if you use `dark` theme (layout) you could add at the end this rule:  
       ```
       .dark .tr_tabs_alt {
